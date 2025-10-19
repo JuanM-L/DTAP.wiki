@@ -1,7 +1,7 @@
 
 ***
 
-# 1.0:
+# 1.0
 
 Acá se comenzo, se intento comenzar en epica games, steam y playstore, el cambio de precio de dolar a ARS🇦🇷 en esas tres.
 
@@ -23,7 +23,7 @@ y acá muestra cuanto funciono:
 | Epic Games |  :negative_squared_cross_mark:      |
 | Play Store | :negative_squared_cross_mark:     |
 
-# 1.0.3:
+# 1.0.3
 
 Acá se intento poner a la epic store y roblox para cambiar el precio de dolar a ARS, solo que no encontramos la forma en como cambiar el precio de los dolares a pesos argentinos en robloxs.
 
